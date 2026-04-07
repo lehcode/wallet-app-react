@@ -55,8 +55,7 @@ Screenshots are intentionally not committed to the repository so they can reflec
 
 The repository includes a GitHub Actions workflow at `.github/workflows/ci-cd.yml`.
 
-- Pull requests to `main` or `master` run `npm ci` and `npm run lint`.
-- Pushes to `main` or `master` run lint first and then trigger a Vercel production deployment.
+- Pushes to `main` or `master` run `npm ci`, `npm run lint`, and then trigger a Vercel production deployment.
 
 Configure these GitHub repository secrets before enabling deployments:
 
