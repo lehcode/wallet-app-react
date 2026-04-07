@@ -46,10 +46,10 @@ export function formatTransactionDateLabel(
   }
 
   if (dayDifference === 1) {
-    return "Yesterday";
+    return dayNameFormatter.format(transactionDate);
   }
 
-  if (dayDifference < 7) {
+  if (dayDifference < 8) {
     return dayNameFormatter.format(transactionDate);
   }
 

@@ -11,6 +11,10 @@ export type Transaction = {
   authorizedUser?: string;
   iconKey: string;
   iconColor: string;
+  iconForegroundColor?: string;
+  iconLabel?: string;
+  rewardRate?: string;
+  displayDateLabel?: string;
   location?: string;
   source?: string;
 };

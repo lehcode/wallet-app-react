@@ -28,12 +28,16 @@ const iconMap: Record<string, IconDefinition> = {
 type TransactionIconProps = {
   iconKey: string;
   iconColor: string;
+  iconForegroundColor?: string | undefined;
+  iconLabel?: string | undefined;
   className?: string;
 };
 
 export function TransactionIcon({
   iconKey,
   iconColor,
+  iconForegroundColor = "#ffffff",
+  iconLabel,
   className = "",
 }: TransactionIconProps) {
   const icon = iconMap[iconKey] ?? faWallet;
@@ -41,9 +45,22 @@ export function TransactionIcon({
   return (
     <span
       className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl ${className}`}
-      style={{ backgroundColor: iconColor }}
+      style={{ background: iconColor }}
     >
-      <FontAwesomeIcon icon={icon} className="text-lg text-white" />
+      {iconLabel ? (
+        <span
+          className="text-[0.48rem] font-bold uppercase tracking-[0.1em]"
+          style={{ color: iconForegroundColor }}
+        >
+          {iconLabel}
+        </span>
+      ) : (
+        <FontAwesomeIcon
+          icon={icon}
+          className="text-lg"
+          style={{ color: iconForegroundColor }}
+        />
+      )}
     </span>
   );
 }

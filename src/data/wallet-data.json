@@ -13,7 +13,9 @@
       "pending": true,
       "authorizedUser": "Diana",
       "iconKey": "apple",
-      "iconColor": "#3c3c41",
+      "iconColor": "#565656",
+      "rewardRate": "3%",
+      "displayDateLabel": "Yesterday",
       "source": "Apple Services"
     },
     {
@@ -24,8 +26,9 @@
       "amount": 174,
       "date": "2026-04-06",
       "pending": false,
-      "iconKey": "payment",
-      "iconColor": "#2f3441",
+      "iconKey": "apple",
+      "iconColor": "linear-gradient(135deg, #ff9f49 0%, #ffcc55 55%, #915dff 100%)",
+      "displayDateLabel": "Tuesday",
       "source": "ACH Transfer"
     },
     {
@@ -38,7 +41,9 @@
       "pending": false,
       "authorizedUser": "Diana",
       "iconKey": "apple",
-      "iconColor": "#4b4b51",
+      "iconColor": "#565656",
+      "rewardRate": "3%",
+      "displayDateLabel": "Tuesday",
       "source": "Apple Services"
     },
     {
@@ -49,8 +54,9 @@
       "amount": 99.71,
       "date": "2026-04-04",
       "pending": false,
-      "iconKey": "payment",
-      "iconColor": "#3b4252",
+      "iconKey": "apple",
+      "iconColor": "linear-gradient(135deg, #ff9f49 0%, #ffcc55 55%, #915dff 100%)",
+      "displayDateLabel": "Saturday",
       "source": "ACH Transfer"
     },
     {
@@ -61,8 +67,9 @@
       "amount": 73.58,
       "date": "2026-04-03",
       "pending": false,
-      "iconKey": "payment",
-      "iconColor": "#2f3a4c",
+      "iconKey": "apple",
+      "iconColor": "linear-gradient(135deg, #ff9f49 0%, #ffcc55 55%, #915dff 100%)",
+      "displayDateLabel": "Monday",
       "source": "ACH Transfer"
     },
     {
@@ -71,10 +78,14 @@
       "name": "IKEA",
       "description": "Home office shelf",
       "amount": 21.61,
-      "date": "2026-04-01",
+      "date": "2020-10-12",
       "pending": false,
       "iconKey": "store",
-      "iconColor": "#20426f",
+      "iconColor": "#0e55b8",
+      "iconLabel": "IKEA",
+      "iconForegroundColor": "#ffd538",
+      "rewardRate": "2%",
+      "displayDateLabel": "10/12/20",
       "location": "Round Rock, TX",
       "source": "In-store purchase"
     },
@@ -84,10 +95,13 @@
       "name": "Target",
       "description": "Household essentials",
       "amount": 73.58,
-      "date": "2026-03-31",
+      "date": "2020-10-10",
       "pending": false,
       "iconKey": "target",
-      "iconColor": "#612f39",
+      "iconColor": "#ffffff",
+      "iconForegroundColor": "#df1617",
+      "rewardRate": "2%",
+      "displayDateLabel": "10/10/20",
       "location": "Cedar Park, TX",
       "source": "Tap to pay"
     },
@@ -100,7 +114,8 @@
       "date": "2026-03-29",
       "pending": false,
       "iconKey": "entertainment",
-      "iconColor": "#3f3657",
+      "iconColor": "#434850",
+      "rewardRate": "1%",
       "location": "Lakeline, TX",
       "source": "Online booking"
     },
@@ -113,7 +128,8 @@
       "date": "2026-03-27",
       "pending": false,
       "iconKey": "drive",
-      "iconColor": "#32424c",
+      "iconColor": "#48515b",
+      "rewardRate": "2%",
       "source": "Ride share"
     },
     {
@@ -125,7 +141,8 @@
       "date": "2026-03-20",
       "pending": false,
       "iconKey": "cart",
-      "iconColor": "#355042",
+      "iconColor": "#415446",
+      "rewardRate": "3%",
       "location": "Austin, TX",
       "source": "Card Present"
     },
@@ -138,7 +155,8 @@
       "date": "2026-03-12",
       "pending": false,
       "iconKey": "coffee",
-      "iconColor": "#544637",
+      "iconColor": "#5c493b",
+      "rewardRate": "2%",
       "location": "Austin, TX",
       "source": "Card Present"
     },
@@ -150,8 +168,8 @@
       "amount": 250,
       "date": "2026-02-25",
       "pending": false,
-      "iconKey": "payment",
-      "iconColor": "#314055",
+      "iconKey": "apple",
+      "iconColor": "linear-gradient(135deg, #ff9f49 0%, #ffcc55 55%, #915dff 100%)",
       "source": "ACH Transfer"
     }
   ]

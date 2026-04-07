@@ -45,7 +45,12 @@ export default async function TransactionDetailPage({
     },
     {
       label: "Relative Date",
-      value: formatTransactionDateLabel(transaction.date),
+      value:
+        transaction.displayDateLabel ?? formatTransactionDateLabel(transaction.date),
+    },
+    {
+      label: "Reward Rate",
+      value: transaction.rewardRate,
     },
     {
       label: "Description",
@@ -66,62 +71,66 @@ export default async function TransactionDetailPage({
   ].filter((detail) => detail.value);
 
   return (
-    <div className="min-h-screen bg-[radial-gradient(circle_at_top,_#ffffff_0%,_#f6f1ea_45%,_#efe8de_100%)] px-4 py-6 text-slate-950 sm:py-10">
-      <main className="mx-auto flex w-full max-w-[420px] flex-col gap-4 rounded-[34px] border border-white/60 bg-[rgba(250,248,245,0.96)] p-4 shadow-[0_25px_80px_rgba(95,78,58,0.18)] backdrop-blur">
+    <div className="min-h-screen bg-[#f4f4f8] px-[10px] py-[14px] text-[#1d1f24]">
+      <main className="mx-auto flex w-full max-w-[304px] flex-col gap-3 bg-[#f4f4f8]">
         <Link
           href="/"
-          className="inline-flex items-center gap-2 self-start rounded-full bg-white px-4 py-2 text-sm font-semibold text-slate-700 shadow-[0_12px_30px_rgba(15,23,42,0.06)] transition hover:text-slate-950"
+          className="inline-flex items-center gap-2 self-start rounded-[999px] bg-white px-3 py-2 text-[12px] font-semibold text-[#4f525a] shadow-[0_1px_0_rgba(15,23,42,0.04)] transition hover:text-[#13151a]"
         >
           <FontAwesomeIcon icon={faArrowLeftLong} className="text-xs" />
           Back
         </Link>
 
-        <section className="rounded-[28px] bg-white p-5 shadow-[0_12px_30px_rgba(15,23,42,0.06)]">
-          <div className="flex items-start gap-4">
+        <section className="rounded-[14px] bg-white p-4 shadow-[0_1px_0_rgba(15,23,42,0.04)]">
+          <div className="flex items-start gap-3">
             <TransactionIcon
               iconKey={transaction.iconKey}
               iconColor={transaction.iconColor}
-              className="h-14 w-14 text-xl"
+              iconForegroundColor={transaction.iconForegroundColor}
+              iconLabel={transaction.iconLabel}
+              className="h-11 w-11 rounded-[8px] text-[0.95rem]"
             />
 
             <div className="min-w-0 flex-1">
-              <p className="text-sm font-medium uppercase tracking-[0.22em] text-slate-400">
+              <p className="text-[11px] font-medium uppercase tracking-[0.18em] text-[#b0b2bb]">
                 Transaction Detail
               </p>
-              <h1 className="mt-1 text-[1.9rem] font-semibold leading-none tracking-tight text-slate-950">
+              <h1 className="mt-1 text-[24px] font-semibold leading-none tracking-[-0.03em] text-[#15171c]">
                 {transaction.name}
               </h1>
-              <p className="mt-2 text-sm leading-6 text-slate-500">
+              <p className="mt-2 text-[12px] leading-5 text-[#9a9ca5]">
                 {transaction.pending ? "Pending" : "Posted"} transaction
               </p>
             </div>
           </div>
 
-          <div className="mt-8 rounded-[24px] bg-slate-950 px-5 py-6 text-white">
-            <p className="text-sm font-medium uppercase tracking-[0.22em] text-white/60">
+          <div className="mt-5 rounded-[12px] bg-[#15171c] px-4 py-5 text-white">
+            <p className="text-[11px] font-medium uppercase tracking-[0.18em] text-white/60">
               Amount
             </p>
-            <p className="mt-2 text-[2.5rem] font-semibold leading-none tracking-tight">
+            <p className="mt-2 text-[30px] font-semibold leading-none tracking-[-0.03em]">
               {formatTransactionAmount(transaction)}
             </p>
           </div>
 
-          <dl className="mt-6 divide-y divide-slate-100">
+          <dl className="mt-5 divide-y divide-[#f0f0f3]">
             {details.map((detail) => (
               <div
                 key={detail.label}
-                className="grid grid-cols-[110px_minmax(0,1fr)] gap-4 py-4"
+                className="grid grid-cols-[92px_minmax(0,1fr)] gap-3 py-3"
               >
-                <dt className="text-sm font-semibold text-slate-400">
+                <dt className="text-[12px] font-semibold text-[#b0b2bb]">
                   {detail.label}
                 </dt>
-                <dd className="min-w-0 text-sm leading-6 text-slate-700">
+                <dd className="min-w-0 text-[12px] leading-5 text-[#555861]">
                   {detail.value}
                 </dd>
               </div>
             ))}
           </dl>
         </section>
+
+        <div className="mx-auto mt-[2px] h-[5px] w-[110px] rounded-full bg-black" />
       </main>
     </div>
   );

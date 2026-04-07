@@ -12,57 +12,59 @@ export default function Home() {
   const dailyPoints = formatDailyPoints(getDailyPointsForDate());
 
   return (
-    <div className="min-h-screen bg-[radial-gradient(circle_at_top,_#ffffff_0%,_#f6f1ea_45%,_#efe8de_100%)] px-4 py-6 text-slate-950 sm:py-10">
-      <main className="mx-auto flex w-full max-w-[420px] flex-col gap-5 rounded-[34px] border border-white/60 bg-[rgba(250,248,245,0.96)] p-4 shadow-[0_25px_80px_rgba(95,78,58,0.18)] backdrop-blur">
-        <section className="grid grid-cols-2 gap-3">
-          <article className="rounded-[22px] bg-white p-4 shadow-[0_12px_30px_rgba(15,23,42,0.06)]">
-            <p className="text-sm font-medium text-slate-500">Card Balance</p>
-            <p className="mt-1 text-[2rem] font-semibold leading-none tracking-tight text-slate-950">
+    <div className="min-h-screen bg-[#f4f4f8] px-[10px] py-[14px] text-[#1d1f24]">
+      <main className="mx-auto flex w-full max-w-[304px] flex-col gap-4 rounded-none bg-[#f4f4f8]">
+        <section className="grid grid-cols-2 gap-[8px]">
+          <article className="rounded-[12px] bg-white px-[11px] py-[10px] shadow-[0_1px_0_rgba(15,23,42,0.04)]">
+            <p className="text-[13px] leading-4 text-[#50525c]">Card Balance</p>
+            <p className="mt-[3px] text-[17px] font-semibold leading-[1.05] tracking-[-0.03em] text-[#16181d]">
               {formatCurrency(walletData.cardBalance)}
             </p>
-            <p className="mt-2 text-sm font-medium text-slate-400">
+            <p className="mt-[4px] text-[11px] font-medium leading-4 text-[#b6b8c0]">
               {formatCurrency(availableBalance)} Available
             </p>
           </article>
 
-          <article className="row-span-2 flex min-h-[170px] flex-col justify-between rounded-[22px] bg-[#f7f5f2] p-4 shadow-[inset_0_1px_0_rgba(255,255,255,0.9)]">
+          <article className="row-span-2 flex min-h-[126px] flex-col justify-between rounded-[12px] bg-white px-[11px] py-[10px] shadow-[0_1px_0_rgba(15,23,42,0.04)]">
             <div>
-              <p className="text-base font-semibold text-slate-800">
+              <p className="text-[13px] leading-4 text-[#3a3c44]">
                 No Payment Due
               </p>
-              <p className="mt-1 max-w-[14ch] text-sm leading-5 text-slate-400">
+              <p className="mt-[3px] max-w-[14ch] text-[11px] leading-[1.35] text-[#9fa1aa]">
                 You&apos;ve paid your {walletData.statementMonth} balance.
               </p>
             </div>
 
             <div className="flex justify-end">
-              <span className="flex h-16 w-16 items-center justify-center rounded-full bg-white text-2xl text-slate-900 shadow-[0_8px_24px_rgba(15,23,42,0.08)]">
+              <span className="flex h-[56px] w-[56px] items-center justify-center rounded-full bg-[#f1f1f3] text-[22px] text-[#101216]">
                 <FontAwesomeIcon icon={faCheck} />
               </span>
             </div>
           </article>
 
-          <article className="rounded-[22px] bg-white p-4 shadow-[0_12px_30px_rgba(15,23,42,0.06)]">
-            <p className="text-sm font-medium text-slate-500">Daily Points</p>
-            <p className="mt-1 text-[1.65rem] font-semibold leading-none tracking-tight text-slate-950">
+          <article className="rounded-[12px] bg-white px-[11px] py-[10px] shadow-[0_1px_0_rgba(15,23,42,0.04)]">
+            <p className="text-[13px] leading-4 text-[#50525c]">Daily Points</p>
+            <p className="mt-[3px] text-[17px] font-medium leading-[1.05] tracking-[-0.03em] text-[#8d8f97]">
               {dailyPoints}
             </p>
           </article>
         </section>
 
-        <section className="flex flex-col gap-3">
-          <header className="px-1">
-            <h1 className="text-[1.95rem] font-semibold tracking-tight text-slate-950">
+        <section className="flex flex-col gap-[8px]">
+          <header className="px-[2px]">
+            <h1 className="text-[17px] font-semibold tracking-[-0.03em] text-[#14161b]">
               Latest Transactions
             </h1>
           </header>
 
-          <div className="flex flex-col gap-3">
+          <div className="flex flex-col gap-[4px]">
             {latestTransactions.map((transaction) => (
               <TransactionRow key={transaction.id} transaction={transaction} />
             ))}
           </div>
         </section>
+
+        <div className="mx-auto mt-[2px] h-[5px] w-[110px] rounded-full bg-black" />
       </main>
     </div>
   );
